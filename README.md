@@ -4,6 +4,8 @@
 
 ![纯粹日历预览](docs/preview-light.png)
 
+更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 功能
 
 - 300×600 的无边框菜单栏面板，不占 Dock。
