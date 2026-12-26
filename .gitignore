@@ -1,0 +1,9 @@
+/target/
+/src-tauri/target/
+/src-tauri/gen/
+/.tools/
+/.cargo-home/
+/.swift-cache/
+.chrome-profile*/
+.DS_Store
+*.log

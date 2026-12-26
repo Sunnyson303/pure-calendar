@@ -1,0 +1,352 @@
+{
+  "2026": {
+    "legal": {
+      "01-01": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "01-02": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "01-03": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "02-15": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-16": {
+        "name": "除夕",
+        "type": "holiday"
+      },
+      "02-17": {
+        "name": "春节",
+        "type": "holiday"
+      },
+      "02-18": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-19": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-20": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-21": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-22": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-23": {
+        "name": "",
+        "type": "holiday"
+      },
+      "04-04": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "04-05": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "04-06": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "05-01": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-02": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-03": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-04": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-05": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "06-19": {
+        "name": "端午节",
+        "type": "holiday"
+      },
+      "06-20": {
+        "name": "端午节",
+        "type": "holiday"
+      },
+      "06-21": {
+        "name": "端午节",
+        "type": "holiday"
+      },
+      "09-25": {
+        "name": "中秋节",
+        "type": "holiday"
+      },
+      "09-26": {
+        "name": "中秋节",
+        "type": "holiday"
+      },
+      "09-27": {
+        "name": "中秋节",
+        "type": "holiday"
+      },
+      "10-01": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-02": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-03": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-04": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-05": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-06": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-07": {
+        "name": "国庆节",
+        "type": "holiday"
+      }
+    },
+    "workday": {
+      "02-14": {
+        "name": "",
+        "type": "workday"
+      },
+      "02-28": {
+        "name": "春节调休",
+        "type": "workday"
+      }
+    },
+    "festival": {
+      "02-14": {
+        "name": "情人节",
+        "type": "festival"
+      },
+      "03-08": {
+        "name": "妇女节",
+        "type": "festival"
+      },
+      "05-10": {
+        "name": "母亲节",
+        "type": "festival"
+      },
+      "06-01": {
+        "name": "儿童节",
+        "type": "festival"
+      },
+      "06-21": {
+        "name": "父亲节",
+        "type": "festival"
+      },
+      "09-10": {
+        "name": "教师节",
+        "type": "festival"
+      },
+      "12-25": {
+        "name": "圣诞节",
+        "type": "festival"
+      }
+    },
+    "spring_festival": "02-17"
+  },
+  "2027": {
+    "legal": {
+      "01-01": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "01-02": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "01-03": {
+        "name": "元旦",
+        "type": "holiday"
+      },
+      "02-05": {
+        "name": "除夕",
+        "type": "holiday"
+      },
+      "02-06": {
+        "name": "春节",
+        "type": "holiday"
+      },
+      "02-07": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-08": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-09": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-10": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-11": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-12": {
+        "name": "",
+        "type": "holiday"
+      },
+      "02-13": {
+        "name": "",
+        "type": "holiday"
+      },
+      "04-03": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "04-04": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "04-05": {
+        "name": "清明节",
+        "type": "holiday"
+      },
+      "05-01": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-02": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-03": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-04": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "05-05": {
+        "name": "劳动节",
+        "type": "holiday"
+      },
+      "06-09": {
+        "name": "端午节",
+        "type": "holiday"
+      },
+      "09-15": {
+        "name": "中秋节",
+        "type": "holiday"
+      },
+      "10-01": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-02": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-03": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-04": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-05": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-06": {
+        "name": "国庆节",
+        "type": "holiday"
+      },
+      "10-07": {
+        "name": "国庆节",
+        "type": "holiday"
+      }
+    },
+    "workday": {
+      "01-31": {
+        "name": "春节调休",
+        "type": "workday"
+      },
+      "02-14": {
+        "name": "春节调休",
+        "type": "workday"
+      },
+      "05-08": {
+        "name": "劳动节调休",
+        "type": "workday"
+      },
+      "09-26": {
+        "name": "国庆节调休",
+        "type": "workday"
+      },
+      "10-09": {
+        "name": "国庆节调休",
+        "type": "workday"
+      }
+    },
+    "festival": {
+      "02-14": {
+        "name": "情人节",
+        "type": "festival"
+      },
+      "03-08": {
+        "name": "妇女节",
+        "type": "festival"
+      },
+      "05-09": {
+        "name": "母亲节",
+        "type": "festival"
+      },
+      "06-01": {
+        "name": "儿童节",
+        "type": "festival"
+      },
+      "06-20": {
+        "name": "父亲节",
+        "type": "festival"
+      },
+      "09-10": {
+        "name": "教师节",
+        "type": "festival"
+      },
+      "12-25": {
+        "name": "圣诞节",
+        "type": "festival"
+      }
+    },
+    "spring_festival": "02-06"
+  }
+}

@@ -1,0 +1,35 @@
+[package]
+name = "pure-calendar"
+version = "0.1.0"
+description = "纯粹日历 — 一朵安静的 macOS 菜单栏日历"
+authors = ["PureCalendar"]
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "pure_calendar_lib"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "PureCalendar"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["macos-private-api", "tray-icon", "image-png"] }
+tauri-plugin-autostart = "2"
+tauri-nspanel = "2.1"
+tyme4rs = "1.5"
+chrono = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+fastrand = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+strip = true
+panic = "abort"
