@@ -1,0 +1,40 @@
+name: Publish GitHub Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout release artifacts
+        uses: actions/checkout@v4
+
+      - name: Create GitHub Release and upload artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          VERSION="${TAG#v}"
+          DMG="dist/PureCalendar-${VERSION}-arm64.dmg"
+          ZIP="dist/PureCalendar-${VERSION}-arm64.app.zip"
+
+          test -f "$DMG"
+          test -f "$ZIP"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              "$DMG" "$DMG.sha256" "$ZIP" "$ZIP.sha256" \
+              --clobber
+          else
+            gh release create "$TAG" \
+              "$DMG" "$DMG.sha256" "$ZIP" "$ZIP.sha256" \
+              --title "纯粹日历 $TAG" \
+              --notes-file CHANGELOG.md
+          fi
