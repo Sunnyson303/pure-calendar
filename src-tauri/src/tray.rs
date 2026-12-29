@@ -172,8 +172,8 @@ fn build_tray(app: &AppHandle, settings: Settings) -> tauri::Result<()> {
     let menu = Menu::with_items(app, &[&quit])?;
     let now = Local::now();
 
+    // 不设置悬停 tooltip：系统在相邻状态栏图标间悬停时，可能把两个提示叠在桌面上。
     let builder = TrayIconBuilder::with_id(TRAY_ID)
-        .tooltip("纯粹日历")
         .menu(&menu)
         .show_menu_on_left_click(false)
         .on_menu_event(|app, event| {

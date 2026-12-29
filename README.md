@@ -25,9 +25,9 @@
 src-tauri/target/release/bundle/macos/PureCalendar.app
 ```
 
-也可以解压可分发的 `dist/PureCalendar-0.1.0-arm64.app.zip` 后打开。本次构建为 Apple Silicon（arm64）版本，双击即可运行；首次启动只出现菜单栏图标，点击它展开面板。
+也可以解压可分发的 `dist/PureCalendar-0.1.1-arm64.app.zip` 后打开。本次构建为 Apple Silicon（arm64）版本，双击即可运行；首次启动只出现菜单栏图标，点击它展开面板。
 
-DMG 安装镜像：[PureCalendar-0.1.0-arm64.dmg](dist/PureCalendar-0.1.0-arm64.dmg)。打开 DMG 后将「纯粹日历」拖入 Applications 即可；GitHub Releases 也提供 DMG、ZIP 与对应的 SHA-256 校验文件。
+DMG 安装镜像：[PureCalendar-0.1.1-arm64.dmg](dist/PureCalendar-0.1.1-arm64.dmg)。打开 DMG 后将「纯粹日历」拖入 Applications 即可；GitHub Releases 也提供 DMG、ZIP 与对应的 SHA-256 校验文件。
 
 更多界面预览：[深色主题](docs/preview-dark.png)。
 

@@ -1,6 +1,6 @@
 [package]
 name = "pure-calendar"
-version = "0.1.0"
+version = "0.1.1"
 description = "纯粹日历 — 一朵安静的 macOS 菜单栏日历"
 authors = ["PureCalendar"]
 edition = "2021"
